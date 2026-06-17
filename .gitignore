@@ -18,6 +18,8 @@ bin/
 !**/src/main/**/bin/
 !**/src/test/**/bin/
 
+### png ###
+*.png git.png
 ### NetBeans ###
 /nbproject/private/
 /nbbuild/
